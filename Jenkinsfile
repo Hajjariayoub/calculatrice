@@ -12,9 +12,9 @@ pipeline {
         stage('Install') {
             steps { bat 'npm install' }
         }
-        // stage('Test') {
-        //     steps { bat 'npm test' }
-        // }
+        stage('Test') {
+            steps { bat 'npm test' }
+        }
         stage('Build') {
             steps {
                 bat 'node --check index.js'
