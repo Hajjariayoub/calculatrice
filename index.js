@@ -6,10 +6,11 @@ const operations = {
   subtract: (a, b) => a - b,
   multiply: (a, b) => a * b,
   divide: (a, b) => a / b,
+  modulus: (a, b) => a % b,
 };
 
 app.get('/', (req, res) => {
-  res.send('Calculatrice : /add/2/3, /subtract/5/2, /multiply/4/3, /divide/8/2');
+  res.send('Calculatrice : /add/2/3, /subtract/5/2, /multiply/4/3, /divide/8/2, /modulus/10/3');
 });
 
 app.get('/:op/:a/:b', (req, res) => {

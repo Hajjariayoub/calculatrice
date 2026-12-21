@@ -7,6 +7,7 @@ describe('Calculator API', () => {
     ['/subtract/5/2', 3],
     ['/multiply/4/3', 12],
     ['/divide/8/2', 4],
+    ['/modulus/10/3', 1],
   ])('%s', async (url, expected) => {
     const res = await request(app).get(url);
     expect(res.statusCode).toBe(200);
